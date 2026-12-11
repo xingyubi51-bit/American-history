@@ -1,0 +1,85 @@
+==========================================================
+《合众记》· 更新补丁（E53–E56 主线 + S27-1、S28-1、S29-1 支线）
+用法：把下面各块并入 00_brief.txt（及此前各份补丁）的【十一、进度表】【十二、伏笔账本】【十三、译名表】；三期支线另并入 sideline-plan.md。
+==========================================================
+
+【零、给用户的说明】
+1. 本批一次写了 4 期主线（E53–E56）+ 3 期支线（S27-1、S28-1、S29-1），共 7 份 TXT，另附合并版（按阅读顺序）和 7 张封面（PNG，1568×882）。主线从 E52 的下一期接着写，没有改动大纲期数。E53 写到 1961 年 1 月告别演说；E54 写到 1965 年 1 月；E55 写到 1969 年 1 月；E56 写到 1973 年 1 月（巴黎协定签署前后）。
+2. 阅读顺序：E53 → S27-1 → S28-1 → E54 → S29-1 → E55 → E56。
+3. 支线：写不写、写几期、放哪里
+   · 原则不变：只在“主线一期装不下、但这件事本身有独立因果链”的地方开。这一批开 3 期，与上一批持平。
+   · S27-1《州际公路是怎样穿过城市的》（接 E53 后）：E52 讲了立法与钱，E53 没有篇幅讲建设。这条线有独立的因果链：为什么路要进城、拆谁的房子、赔多少钱、谁挡得住、法律怎样回头补口子。它是 S26-1（红线与郊区）的另一半，也是 E55（公平住房、城市骚乱）、E56（环保与规制）的前置。也就是上一批补丁里的候选 S30，本批提前，并重新编号为 S27。
+   · S28-1《八叛逆：硅谷是怎样被一张军方订单点着的》（接 S27-1 后）：技术链上“政府当第一个顾客”的完整样本。E53 只能点到 DARPA；E57、E62 的半导体与互联网都要回收它。
+   · S29-1《阿波罗：一个目标，四十万人，两万家公司》（接 E54 后）：E54 只能给肯尼迪的一句承诺。这一期专讲钱怎么拆成合同、铺到哪些选区，以及与苏联体制的对照。
+   · 这批没有再开的：民权运动（并入 E53、E54、E55，各自按立法交易表写）；越南战争的军事过程（只写预算与决策结构，并入 E54–E56）；水门（E56 只写到闯入，主体留给 E57）；1971 年尼克松冲击（并入 E56，不单开）；中美破冰（并入 E56 一段）。
+   · 后续建议候选（未写，你若要我再写）：
+     S30《苏伊士 1956：英镑是怎样被美国按住的》（金融霸权链，E52 只有一段，可接在 E53 之前补）；
+     S31《底特律条约：工会与企业的一份五年合同》（劳动力制度链）；
+     S32《医疗保险是怎样拼出来的：米尔斯的三层蛋糕》（接 E55 后，E55 只用了一段）；
+     S33《黄金总库：1961–1968 年一场守不住的防线》（接 E55 后，金融霸权链）；
+     S34《1965 年移民法：一部“不会改变人口结构”的法》（接 E55 后）。
+   · 编号：本批实际用了 S27、S28、S29；此后若写，请从 S30 起编号（与上面候选一致）。
+4. 封面：沿用 E37–E52、S18–S26 的版式（左上标签、双行大标题、丝带副标题、星爆数字、底栏、年份描边字、右下卡通图标）。主线红标签 + 金边，支线青标签 + 青色虚线框。每期换一套配色：E53 砖橙、S27-1 石板灰、S28-1 橄榄金、E54 靛蓝、S29-1 午夜蓝、E55 军绿、E56 咖啡金。
+   与 E37 以后的封面一样，是脚本画的矢量卡通，不是 AI 出图。脚本在 tools/make_covers.mjs（Node + @resvg/resvg-js，字体 Noto Sans SC Black/Bold，字体文件不入库），封面数据在 tools/covers.json，改标题、数字或配色，直接改 JSON 再跑：node make_covers.mjs 输出目录。
+   本批为复刻原版式新写了脚本，图标是新画的（卫星、学校、路牌、芯片、晶圆、导弹、电视、砖墙、火箭、月球、头盔、卷轴、金条、乒乓拍），与此前封面细节可能有细微差别，但版式与字号一致。
+5. 字数（口播，去掉空白，含标点，不含头部与核查清单，脚本 tools/count.mjs）：
+   · E53 约 8850；E54 约 9075（接近 9500 上限，若要压缩，优先砍“贸易扩展法”与“黄金补丁”两小段）；E55 约 7674；E56 约 8740。
+   · S27-1 约 4830（低于规划线 5200，可补一段“东海岸以外的案例：西雅图与波特兰”）；S28-1 约 5970、S29-1 约 6110（高于 5600，可砍小剧场）。
+   · 逗号密度（每百字）：E53 约 4.8；E54 约 7.2；E55 约 9.1；E56 约 10.0；S27 约 6.2；S28 约 6.6；S29 约 8.0。E55、E56 偏高，朗读前建议再连一遍句。
+6. 与既有设定的出入，请你拍板：
+   a) E53 提前写了黄金外流与特里芬难题（大纲把它放在 E56）。理由：1958–1960 年黄金流出是真实的结构变化，E56 的 1971 年不应显得突兀。E56 保留“尼克松冲击”的主体，并作回收。
+   b) E54 把肯尼迪与约翰逊合并为一期（沿用大纲），写到 1965 年 1 月，约翰逊的《民权法》《减税》《北部湾》都收进来；伟大社会的立法放进 E55。
+   c) 大纲 E55 写“越南战争升级、1968 年动荡之年”。本批把“伟大社会”（医疗保险、教育、选举权、移民）与战争融资放成一对账单，并写到 1968 年大选结果。
+   d) E56 的“环保署”部分，按“用规制代替拨款”的结构写，没有写成“尼克松是环保总统”。这是分析性判断，已标注。
+   e) 民权与种族议题：E53、E54、E55 继续按“谁提议、谁出钱、谁得利、谁反对、谁让步”写，不做道德表态。小石城一节写了“联邦出手的两层理由”，两层都有文献支持，其中“冷战形象”一层标为“学界解读”。
+   f) 阿波罗：没有写成“登月精神”，而是写成项目管理、地理分配与合同结构；与苏联的对照写明“不是哪种制度更好，而是哪种组织更适合这件事”。
+   g) 近年的事（2020 年后）本批未涉及，无需联网核查。已有的数字凡标“待核”的，定稿前请复核；尤其是 E53 的 NSF 预算增幅、E54 的国防预算数字、E55 的战争开支分年数字、S27-1 的迁出户数、S28-1 的军方占集成电路销量比例。
+7. 所有引语均为意译；原文引用处已在核查清单里标注。
+
+【十一、进度表（新增）】
+E53  一颗小球，一所中学，和一张告别的账单（艾森豪威尔第二任期，1957–1961）                    已完成（v2）
+S27-1 州际公路是怎样穿过城市的（接 E53 后）                                                    已完成（v2 支线）
+S28-1 八叛逆：硅谷是怎样被一张军方订单点着的（接 S27-1 后）                                    已完成（v2 支线）
+E54  十三天，一个减税方案，和一场被推迟的账单（肯尼迪与约翰逊，1961–1965）                    已完成（v2）
+S29-1 阿波罗：一个目标，四十万人，两万家公司（接 E54 后）                                      已完成（v2 支线）
+E55  黄油与大炮：约翰逊的两张账单（1965–1969）                                                已完成（v2）
+E56  金窗口关上了：尼克松的第一个任期（1969–1973）                                            已完成（v2）
+E57  尼克松第二任期 / 福特（1973–1977）                                                        待写：《排队加油的国家：水门、禁运和滞胀》
+
+【十二、伏笔账本】
+本批各期的“伏笔登记”，已写在每份稿件末尾，请原样并入总账本。此处只列“回收”：
+〔回收〕
+[S24-1] 科研合同制与联邦基础研究经费 → E53 已回收（NASA、DARPA、国防教育法）；S28-1、S29-1 继续
+[S24-1] 军工—科研复合体 → E53 已回收（告别演说）
+[E52] 州际公路与公路信托基金 → E53 提及；S27-1 已回收（城市影响、拆迁、1973 年转换）
+[E52] 布朗案与蒙哥马利 → E53 已回收（小石城）；E54（伯明翰）、E55（选举权法）继续
+[E52] 苏伊士与英镑 → E53 已回收（黄金外流）；E56 已回收（1971）
+[E52] “新面貌”、核威慑 → E53、E54 已回收（灵活反应、古巴导弹危机）
+[E52] 底特律条约与雇主福利 → E55 已回收（医疗保险、医疗补助与雇主保险并存）
+[E52] 郊区、长期按揭、消费信贷 → S27-1 已回收；E55（1966 年信贷紧缩）部分回收；E59、E65 继续
+[S26-1] 学区与房地产税差距 → S27-1 已回收（税基）；E55 已回收（《初等与中等教育法》第一章）
+[S26-1] 红线与衰败区 → S27-1 已回收；E55（《公平住房法》）已回收
+[E49] 雇主医保与战时工资冻结 → E55 已回收（医疗保险）
+[E49] 墨西哥短工计划 → E55 已回收（1964 年终止、1965 年移民法）
+[E48] 保守联盟 → E54、E55 已回收（规则委员会、1964 年大选后压倒）
+[E50] 《就业法》与经济顾问委员会 → E54 已回收（新经济学、海勒）
+[E51] 联储独立与马丁 → E55 已回收（1965 年加息冲突）；E56（伯恩斯）继续
+[E50] 布雷顿森林与缺美元的世界 → E53、E55、E56 已回收（外流、总库、1971）
+[E44] 1924 移民法 → E55 已回收（1965 年移民法）
+[E47] 联邦用钱换规则（社会保障、住房） → E54、E55 已回收（《民权法》第六章）
+〔新增〕见各稿末尾。
+
+【十三、译名表（追加）】
+Sputnik 斯普特尼克；Laika 莱卡；Orval Faubus 奥瓦尔·福布斯；Little Rock Nine 小石城九人；Central High School 中央中学；Cooper v. Aaron 库珀诉阿伦案；Gaither Committee 盖瑟委员会；Explorer 1 探险者一号；Vanguard 先锋（运载火箭）；Jupiter-C 丘比特-C；Wernher von Braun 沃纳·冯·布劳恩；NASA 国家航空航天局；ARPA/DARPA 高级研究计划局；James Killian 詹姆斯·基利安；National Defense Education Act 《国防教育法》；Lister Hill 利斯特·希尔；Carl Elliott 卡尔·埃利奥特；Landrum–Griffin Act 《兰德勒姆—格里芬法》；McClellan Committee 麦克莱伦委员会；Jimmy Hoffa 吉米·霍法；Robert Triffin 罗伯特·特里芬；Gary Powers 加里·鲍尔斯；Malcolm Moos 马尔科姆·穆斯；military-industrial complex 军工复合体；Corona 科罗纳（侦察卫星）
+Robert Moses 罗伯特·摩西；Cross Bronx Expressway 跨布朗克斯高速；Jane Jacobs 简·雅各布斯；Overtown 奥弗敦；Rondo 朗多；Lower Manhattan Expressway 下曼哈顿高速；Section 4(f) 第 4(f) 条；Overton Park 奥弗顿公园；Nathaniel Baum-Snow 纳撒尼尔·鲍姆—斯诺；Lewis Mumford 刘易斯·芒福德；Bureau of Public Roads 联邦公共道路局（联邦公路局）
+Bell Labs 贝尔实验室；William Shockley 威廉·肖克利；Traitorous Eight 八叛逆；Julius Blank 朱利叶斯·布兰克；Victor Grinich 维克多·格里尼奇；Jean Hoerni 让·霍尔尼；Eugene Kleiner 尤金·克莱纳；Jay Last 杰·拉斯特；Gordon Moore 戈登·摩尔；Robert Noyce 罗伯特·诺伊斯；Sheldon Roberts 谢尔顿·罗伯茨；Fairchild Semiconductor 仙童半导体；Sherman Fairchild 谢尔曼·费尔柴尔德；Arthur Rock 亚瑟·洛克；Frederick Terman 弗雷德里克·特曼；Jack Kilby 杰克·基尔比；planar process 平面工艺；Kleiner Perkins 凯鹏华盈；Sequoia Capital 红杉资本；AnnaLee Saxenian 安娜李·萨克森宁
+Robert McNamara 罗伯特·麦克纳马拉；Douglas Dillon 道格拉斯·狄龙；Walter Heller 沃尔特·海勒；Howard W. Smith 霍华德·史密斯；Bay of Pigs 猪湾；Brigade 2506 2506 旅；flexible response 灵活反应；Roger Blough 罗杰·布劳；Harry Byrd 哈里·伯德；Interest Equalization Tax 利息平衡税；London Gold Pool 伦敦黄金总库；Roosa bonds 罗萨债券；Trade Expansion Act 《贸易扩展法》；ExComm 执行委员会；quarantine 隔离；Anatoly Dobrynin 阿纳托利·多勃雷宁；Vasily Arkhipov 瓦西里·阿尔希波夫；Rudolf Anderson 鲁道夫·安德森；Pierre Salinger 皮埃尔·萨林杰；James Meredith 詹姆斯·梅雷迪思；Ross Barnett 罗斯·巴尼特；Bull Connor “公牛”康纳；Everett Dirksen 埃弗里特·德克森；Richard Russell 理查德·拉塞尔；Heart of Atlanta Motel 亚特兰大心脏旅馆；Molly Orshansky 莫莉·奥山斯基；Economic Opportunity Act 《经济机会法》；Gulf of Tonkin 北部湾；Barry Goldwater 巴里·戈德华特
+James Webb 詹姆斯·韦布；Alan Shepard 艾伦·谢泼德；Yuri Gagarin 尤里·加加林；Albert Thomas 阿尔伯特·托马斯；John Stennis 约翰·斯坦尼斯；John Houbolt 约翰·豪博尔特；George Mueller 乔治·穆勒；Sam Phillips 山姆·菲利普斯；lunar orbit rendezvous 月球轨道会合；Saturn V 土星 V；Apollo 1 阿波罗 1 号；Sergei Korolev 谢尔盖·科罗廖夫；N-1 N-1 火箭；Paul Fisher 保罗·费希尔
+Wilbur Mills 威尔伯·米尔斯；Medicare 医疗保险；Medicaid 医疗补助；Elementary and Secondary Education Act 《初等与中等教育法》；Voting Rights Act 《选举权法》；Selma 塞尔玛；Hart–Celler Act 《哈特—塞勒法》（《移民与国籍法》）；Robert Weaver 罗伯特·韦弗；Fair Housing Act 《公平住房法》；Rolling Thunder 滚雷行动；William McChesney Martin 威廉·麦克切斯尼·马丁；Special Drawing Rights 特别提款权；Kennedy Round 肯尼迪回合；Watts 瓦茨；Kerner Commission 克纳委员会；Tet Offensive 春节攻势；Clark Clifford 克拉克·克利福德；Hubert Humphrey 休伯特·汉弗莱；George Wallace 乔治·华莱士
+Henry Kissinger 亨利·基辛格；John Connally 约翰·康纳利；Arthur Burns 亚瑟·伯恩斯；Paul Volcker 保罗·沃尔克；George Shultz 乔治·舒尔茨；Peter Peterson 彼得·彼得森；Paul McCracken 保罗·麦克拉肯；Vietnamization 越南化；Pentagon Papers 《五角大楼文件》；Daniel Ellsberg 丹尼尔·埃尔斯伯格；Gates Commission 盖茨委员会；EPA 环境保护署；OSHA 职业安全与健康管理局；Philadelphia Plan 费城计划；Family Assistance Plan 家庭援助计划；Smithsonian Agreement 史密森协议；SALT I 第一阶段限制战略武器条约；ABM Treaty 《反弹道导弹条约》；George McGovern 乔治·麦戈文；Earl Butz 厄尔·巴茨；Watergate 水门；Nixon shock 尼克松冲击
+
+【十四、修订建议（留言区）】
+1. [结构] E54 篇幅偏长（约 9075 字），内容有四块（财政、古巴、民权、约翰逊接棒）。若要保持 30 分钟，建议口播时删去“贸易扩展法”与“伯明翰”之外的民权细节，改在 E55 开头补一句。
+2. [口径] 各期“约数”“待核”在定稿前需联网复核；尤其是黄金储备数字（E53、E55）、联邦赤字（FY1959、FY1968）、战争开支（E55）。
+3. [E56/E57 衔接] E56 的“石油美元”仅作预告性判断，具体的 1974 年美沙协议与美国国债流入，留给 E57–E58，写时需联网核查。
+4. [E57 起] 水门、福特、石油危机、滞胀，建议 E57 开头先接 E56 的“价格管制反弹”，再写禁运。
